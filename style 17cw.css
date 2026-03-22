@@ -1,0 +1,84 @@
+.div {
+    border: 1px solid purple;
+    height:200px;
+    width: 640px;
+    background-color: purple;
+    color: white;
+   text-align: center;
+}
+.div1 {
+    padding-top: 50px;
+}
+.div2 {
+    border: 1px solid rgb(248, 240, 240);
+    background-color: rgb(247, 242, 242);
+    color: purple;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.div3 {
+    border: 1px solid rgb(236, 231, 231);
+    height: 460px;
+    width: 640px;
+     background-color: rgb(124, 121, 124);
+    color: rgb(216, 45, 45);
+  
+} 
+.div4 {
+    border: 1px solid rgb(235, 226, 226);
+    height: 120px;
+    width: 500px;
+     background-color: rgb(243, 244, 247);
+    color: rgb(238, 14, 171);
+    margin-left: 70px;
+    margin-right: 70px;
+    text-align: center;
+    padding-left: 35px;
+    margin-top: 20px;
+   
+   mar
+}
+.black {
+    color: black; 
+    text-align: left;
+    padding-left: 35px;
+}
+
+.div5 {
+    border: 1px solid rgb(198, 201, 51);
+    height: 120px;
+    width: 599px;
+    background-color: rgb(231, 243, 68);
+    color: rgb(22, 2, 2);
+   padding-left:40px ;
+   margin-top: 20px;
+
+}
+.div6 {
+    border: 1px solid white;
+    height: 30px;
+    width: 400pxpx;
+    background-color: rgb(241, 236, 236);  
+    margin-right: 40px; 
+    color: rgb(241, 10, 172);
+
+}
+.div7 {
+    border: 1px solid black;
+    height: 150px;
+    width: 634px;
+    background-color: black;
+   margin-top: 30px;
+}
+.div8 {
+    border:1px solid ;
+    height: 20px;
+    width: 490 px;
+    background-color: white;
+    border-bottom: 40px;
+color: rgb(240, 7, 150);
+padding-left: 199px;
+margin-top: 60px;
+padding-bottom:22px ;
+
+}

@@ -1,0 +1,38 @@
+h1{
+   font-size: 50px; 
+   color: red;
+   background-color: aqua;
+}
+.h2{
+    font-size: 40px;
+    color: blue;
+    background-color: rgb(208, 186, 229);
+
+}
+.x{
+    height: 80px;
+    width: 80px;
+    border: 1px solid rgb(235, 8, 65);
+    background-color: rgb(8, 223, 61);
+    border-radius: 50%;
+}
+   .y {
+    height: 80px;
+    width: 80px;
+    border: 1px solid red;
+    background-color: red;
+    border-radius: 80%;
+   } 
+   .z {
+    height: 80px;
+    width: 80px;
+    border: 1px solid yellow;
+    border-radius: 50%;
+    background-color: yellow;
+   }
+   .a1 {
+    background-color: rgb(41, 40, 40);
+    height: 250px;
+    width: 100px;
+    border: 2px solid black;
+   }

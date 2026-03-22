@@ -1,0 +1,39 @@
+.padding{
+text-align: center;
+   }
+   .div1{
+    border: 1px solid rgb(14, 13, 13);
+    height: 120px;
+    width: 300px;
+    padding-right: px;
+    text-align: center;
+    margin-left: 100px;
+    background-color: rgb(228, 223, 223);
+   }
+   .div2 {
+     border: 1px solid rgb(14, 13, 13);
+    height: 120px;
+    width: 320px;
+    padding-right: 30pxpx;
+    margin-left: 100px;
+    padding-left: 20px;
+     background-color: rgb(224, 219, 219);
+
+   }
+   .div3 {
+     border: 1px solid rgb(14, 13, 13);
+    height: 120px;
+    width: 280px;
+    padding-right: px;
+     margin-left: 150px;
+     padding right:30px ;
+     background-color: rgb(228, 226, 226);
+   }
+   .div4 {
+     border: 1px solid rgb(14, 13, 13);
+    height: 120px;
+    width: 400px;
+    padding-right: px;
+     margin-left: 90px;
+     background-color: rgb(228, 225, 225);
+   }

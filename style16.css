@@ -1,0 +1,38 @@
+.div1{
+    border: 1px solid black;
+    height: 330px;
+    width: 330px; 
+    margin-left: 110px ;
+    background-color: rgb(240, 234, 234);
+    border-radius: 12px;
+}
+.div2{
+    border: 1px solid rgb(8, 8, 8);
+    height: 110px;
+    width: 328px; 
+   border-top-right-radius: 12px;
+   border-top-left-radius: 12px;
+   background-color: blue; 
+}
+.div3{
+    border: 1px solid red;
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+    margin-left: 110px;
+   margin-top: -45px;
+}
+.div4{
+ text-align: center;
+margin: 0%; 
+   
+}
+.buttom{
+    background-color: rgb(10, 10, 223);
+    color: white;
+    margin-left: 130px;
+}
+.font1{
+    font-size: 10px;
+    margin-bottom:0% ;
+}

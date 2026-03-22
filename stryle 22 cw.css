@@ -1,0 +1,16 @@
+.nav {
+    background-color: rgb(56, 54, 54);
+    color: white;
+    height: 700px;
+    width: 300px;
+}
+.welcome {
+    display: flex;
+    margin-left: 320px;
+    margin-top: -700px;
+}
+.container-fluid {
+    background-color: rgb(56, 194, 56);
+    padding-left: -100px;
+
+}

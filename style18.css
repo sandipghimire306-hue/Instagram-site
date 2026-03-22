@@ -1,0 +1,27 @@
+.div1{
+    border: 1px solid rgb(14, 13, 13);
+    height: 400px;
+    width: 600px;
+display: flex;
+flex-direction: row;
+justify-content: space-evenly;
+flex-direction: row-reverse;
+}
+.div2 {
+    border: 1px solid red;
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+}
+.box2 {
+    border: 1px solid red;
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+}
+.box3 {
+    border: 1px solid red;
+    height: 100px;
+    width: 100px;
+    margin-top: 10px;
+}

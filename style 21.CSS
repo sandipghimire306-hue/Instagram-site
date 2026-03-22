@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.list {
+    display: flex;
+    gap: 12px;
+     padding-top: 15px;
+     list-style: none;
+    
+}
+.navbar {
+    display: flex;
+    gap: 12px;
+    background-color: rgb(2, 8, 14);
+    color: white;
+     justify-content: space-between; 
+}
+
+
+
+.pic {
+    height: 900px;
+    width: 12000px;
+    background-image:url(chocolate.jpg);
+    object-fit: fill
+    background-repeat: no-repeat;
+    background-position: right top;
+  
+
+}
